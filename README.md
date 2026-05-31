@@ -23,7 +23,7 @@ This is an Object-Oriented Programming (OOP) based University Portal System deve
 
 ## By
 
-Muhammad Shaheer 
-Taimoor Ghaffar
-Afzal Jan
-Gulraiz Ahmad
+1.Muhammad Shaheer 
+2.Taimoor Ghaffar
+3.Afzal Jan
+4.Gulraiz Ahmad
